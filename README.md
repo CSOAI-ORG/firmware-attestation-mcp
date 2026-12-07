@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/firmware-attestation-mcp -->
-[![MCP Scorecard: 88/100](https://img.shields.io/badge/proofof.ai-88%2F100-5b21b6)](https://proofof.ai/scorecard/firmware-attestation-mcp.html)
 
 # Firmware Attestation MCP
 
@@ -21,7 +20,6 @@ Reports **indicators** (preconditions implants rely on), never "clean". A `BLOCK
 pip install firmware-attestation-mcp
 ```
 © CSOAI LTD (trading as MEOK AI Labs) · MIT
-
 
 ## Configuration
 
@@ -46,7 +44,6 @@ Once configured, ask your assistant, for example:
 - "Use `scan_firmware` to …"
 - "Use `check_ant_signatures` to …"
 - "Use `attest_firmware` to …"
-
 
 <!-- GEO-FOOTER:v1 -->
 
