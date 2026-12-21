@@ -18,7 +18,7 @@ firmware-attestation-mcp = "server:main"
 
 [project.urls]
 Homepage = "https://csoai.org"
-Verify = "https://proofof.ai/api/verify"
+Verify = "https://meok.ai"
 
 [tool.hatch.build.targets.wheel]
 include = ["server.py", "__init__.py"]
