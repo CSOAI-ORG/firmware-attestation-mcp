@@ -56,5 +56,5 @@ sovereign AI core — governed agents with a hash-chained audit trail, mapped to
 compliance charter.
 
 - 🌐 The whole map: **<https://meok.ai/constellation>**
-- 🛡️ AI governance & certification: **<https://councilof.ai>** · **<https://csoai.org>**
+- 🛡️ AI governance measurement: **<https://councilof.ai>** · **<https://csoai.org>**
 - ✅ Verify any signed report: **<https://meok.ai/verify>**
