@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Smoke tests for firmware-attestation-mcp."""
 import sys
+import os as _os
+sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
 import os
 import json
 import pytest
@@ -12,17 +14,17 @@ if os.path.isdir(_shared_auth):
 
 
 def test_server_module_imports():
-    import server
+    from firmware_attestation_mcp import server
     assert server is not None
 
 
 def test_mcp_object_exists():
-    import server
+    from firmware_attestation_mcp import server
     assert hasattr(server, "mcp")
 
 
 def test_tools_are_callable():
-    import server
+    from firmware_attestation_mcp import server
     mcp = server.mcp
     tm = getattr(mcp, "_tool_manager", None)
     if tm is not None:
@@ -35,7 +37,7 @@ def test_tools_are_callable():
 
 
 def test_main_function():
-    import server
+    from firmware_attestation_mcp import server
     assert hasattr(server, "main")
     assert callable(server.main)
 
