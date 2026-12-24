@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "firmware-attestation-mcp"
-version = "1.0.2"
+version = "1.0.3"
 description = "Firmware Attestation MCP — hardware trust layer for sovereign AI. Scan firmware, check NSA-ANT-class persistence indicators (BIOS/SMM/HPA/boot-ROM), HMAC-signed firmware attestation, gate AI inference on verified hardware trust."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -14,7 +14,7 @@ keywords = ["mcp", "firmware", "attestation", "sovereign-ai", "security", "tpm",
 dependencies = ["mcp>=1.2.0"]
 
 [project.scripts]
-firmware-attestation-mcp = "server:main"
+firmware-attestation-mcp = "firmware_attestation_mcp.server:main"
 
 [project.urls]
 Homepage = "https://csoai.org"
@@ -41,3 +41,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["firmware_attestation_mcp"]
